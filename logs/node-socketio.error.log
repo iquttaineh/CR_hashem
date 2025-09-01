@@ -1,0 +1,493 @@
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1
+undefined:21
+}
+^
+
+SyntaxError: Unexpected token } in JSON at position 556
+    at JSON.parse (<anonymous>)
+    at read_config (/home/admin/frappe-bench/apps/frappe/node_utils.js:27:28)
+    at get_conf (/home/admin/frappe-bench/apps/frappe/node_utils.js:38:2)
+    at Object.<anonymous> (/home/admin/frappe-bench/apps/frappe/realtime/index.js:4:14)
+    at Module._compile (node:internal/modules/cjs/loader:1356:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)
+    at Module.load (node:internal/modules/cjs/loader:1197:32)
+    at Module._load (node:internal/modules/cjs/loader:1013:12)
+    at Module.require (node:internal/modules/cjs/loader:1225:19)
+    at require (node:internal/modules/helpers:177:18)
+
+Node.js v18.19.1

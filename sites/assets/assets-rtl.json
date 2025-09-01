@@ -1,0 +1,14 @@
+{
+    "rtl_desk.bundle.css": "/assets/frappe/dist/css-rtl/desk.bundle.R3XYIEGN.css",
+    "rtl_email.bundle.css": "/assets/frappe/dist/css-rtl/email.bundle.ZVBXH2E6.css",
+    "rtl_login.bundle.css": "/assets/frappe/dist/css-rtl/login.bundle.QLGT3TIC.css",
+    "rtl_print.bundle.css": "/assets/frappe/dist/css-rtl/print.bundle.RULZXB3F.css",
+    "rtl_print_format.bundle.css": "/assets/frappe/dist/css-rtl/print_format.bundle.YNCWMDIP.css",
+    "rtl_report.bundle.css": "/assets/frappe/dist/css-rtl/report.bundle.SSIZMVOX.css",
+    "rtl_web_form.bundle.css": "/assets/frappe/dist/css-rtl/web_form.bundle.6A4RZJTD.css",
+    "rtl_website.bundle.css": "/assets/frappe/dist/css-rtl/website.bundle.C2DXYTPT.css",
+    "rtl_erpnext-web.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext-web.bundle.3GMFBF4G.css",
+    "rtl_erpnext.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext.bundle.SRY4DCGU.css",
+    "rtl_erpnext_email.bundle.css": "/assets/erpnext/dist/css-rtl/erpnext_email.bundle.XTPVJ3MP.css",
+    "rtl_hrms.bundle.css": "/assets/hrms/dist/css-rtl/hrms.bundle.C2QYTXJ6.css"
+}

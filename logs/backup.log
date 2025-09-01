@@ -1,0 +1,546 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241010_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-10 12:00:07.258792
+Config  : ./mysite.local/private/backups/20241010_120001-mysite_local-site_config_backup.json 182.0B
+Database: ./mysite.local/private/backups/20241010_120001-mysite_local-database.sql.gz         934.3KiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241013_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-13 12:00:05.846079
+Config  : ./mysite.local/private/backups/20241013_120001-mysite_local-site_config_backup.json 182.0B
+Database: ./mysite.local/private/backups/20241013_120001-mysite_local-database.sql.gz         956.7KiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241014_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-14 12:00:06.189836
+Config  : ./mysite.local/private/backups/20241014_120002-mysite_local-site_config_backup.json 205.0B
+Database: ./mysite.local/private/backups/20241014_120002-mysite_local-database.sql.gz         992.5KiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241017_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-17 12:00:11.661555
+Config  : ./mysite.local/private/backups/20241017_120003-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241017_120003-mysite_local-database.sql.gz         1.1MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241020_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-20 12:00:11.024654
+Config  : ./mysite.local/private/backups/20241020_120004-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241020_120004-mysite_local-database.sql.gz         1.1MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241020_180003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-20 18:00:11.888757
+Config  : ./mysite.local/private/backups/20241020_180003-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241020_180003-mysite_local-database.sql.gz         1.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241021_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-21 12:00:05.963991
+Config  : ./mysite.local/private/backups/20241021_120003-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241021_120003-mysite_local-database.sql.gz         1.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241022_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-22 12:00:07.084286
+Config  : ./mysite.local/private/backups/20241022_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241022_120002-mysite_local-database.sql.gz         1.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241023_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-23 12:00:04.917146
+Config  : ./mysite.local/private/backups/20241023_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241023_120002-mysite_local-database.sql.gz         1.5MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241024_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-24 12:00:05.842923
+Config  : ./mysite.local/private/backups/20241024_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241024_120002-mysite_local-database.sql.gz         1.5MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241024_180003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-24 18:00:15.691202
+Config  : ./mysite.local/private/backups/20241024_180003-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241024_180003-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241025_000002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-25 00:00:05.895545
+Config  : ./mysite.local/private/backups/20241025_000002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241025_000002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241027_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-27 12:00:08.126287
+Config  : ./mysite.local/private/backups/20241027_120003-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241027_120003-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241028_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-28 12:00:09.599261
+Config  : ./mysite.local/private/backups/20241028_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241028_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241029_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-29 12:00:07.277399
+Config  : ./mysite.local/private/backups/20241029_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241029_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241030_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-10-30 12:00:07.146077
+Config  : ./mysite.local/private/backups/20241030_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241030_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241104_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-04 12:00:09.561369
+Config  : ./mysite.local/private/backups/20241104_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241104_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241105_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-05 12:00:07.344580
+Config  : ./mysite.local/private/backups/20241105_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241105_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241106_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-06 12:00:10.243992
+Config  : ./mysite.local/private/backups/20241106_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241106_120002-mysite_local-database.sql.gz         1.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241107_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-07 12:00:07.251601
+Config  : ./mysite.local/private/backups/20241107_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241107_120002-mysite_local-database.sql.gz         1.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241107_180007-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-07 18:00:17.196091
+Config  : ./mysite.local/private/backups/20241107_180007-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241107_180007-mysite_local-database.sql.gz         1.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241114_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-14 12:00:08.456396
+Config  : ./mysite.local/private/backups/20241114_120002-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241114_120002-mysite_local-database.sql.gz         1.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241117_120015-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-17 12:00:47.462874
+Config  : ./mysite.local/private/backups/20241117_120015-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241117_120015-mysite_local-database.sql.gz         1.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241118_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-18 12:00:09.664028
+Config  : ./mysite.local/private/backups/20241118_120004-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241118_120004-mysite_local-database.sql.gz         1.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241119_120011-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-19 12:01:49.734048
+Config  : ./mysite.local/private/backups/20241119_120011-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241119_120011-mysite_local-database.sql.gz         1.9MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241120_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-20 12:00:19.534317
+Config  : ./mysite.local/private/backups/20241120_120005-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241120_120005-mysite_local-database.sql.gz         1.9MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241121_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-21 12:00:18.785313
+Config  : ./mysite.local/private/backups/20241121_120005-mysite_local-site_config_backup.json 204.0B
+Database: ./mysite.local/private/backups/20241121_120005-mysite_local-database.sql.gz         1.9MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241127_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-27 12:00:12.721449
+Config  : ./mysite.local/private/backups/20241127_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241127_120003-mysite_local-database.sql.gz         2.1MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241128_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-11-28 12:00:10.540977
+Config  : ./mysite.local/private/backups/20241128_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241128_120002-mysite_local-database.sql.gz         2.2MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241201_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-01 12:00:14.984296
+Config  : ./mysite.local/private/backups/20241201_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241201_120005-mysite_local-database.sql.gz         2.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241202_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-02 12:00:15.645096
+Config  : ./mysite.local/private/backups/20241202_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241202_120003-mysite_local-database.sql.gz         2.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241203_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-03 12:00:21.521551
+Config  : ./mysite.local/private/backups/20241203_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241203_120005-mysite_local-database.sql.gz         2.5MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241205_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-05 12:00:17.864695
+Config  : ./mysite.local/private/backups/20241205_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241205_120004-mysite_local-database.sql.gz         2.6MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241208_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-08 12:00:10.210916
+Config  : ./mysite.local/private/backups/20241208_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241208_120003-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241209_120010-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-09 12:01:29.350754
+Config  : ./mysite.local/private/backups/20241209_120010-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241209_120010-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241210_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-10 12:00:30.139617
+Config  : ./mysite.local/private/backups/20241210_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241210_120003-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241215_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-15 12:00:18.925284
+Config  : ./mysite.local/private/backups/20241215_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241215_120002-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241216_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-16 12:00:13.574817
+Config  : ./mysite.local/private/backups/20241216_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241216_120005-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241217_120007-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-17 12:00:20.782873
+Config  : ./mysite.local/private/backups/20241217_120007-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241217_120007-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241218_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-18 12:00:08.966122
+Config  : ./mysite.local/private/backups/20241218_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241218_120002-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241219_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-19 12:00:06.364355
+Config  : ./mysite.local/private/backups/20241219_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241219_120002-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241222_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-22 12:00:19.705406
+Config  : ./mysite.local/private/backups/20241222_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241222_120004-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241223_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-23 12:00:21.877185
+Config  : ./mysite.local/private/backups/20241223_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241223_120002-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241223_180004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-23 18:00:19.451910
+Config  : ./mysite.local/private/backups/20241223_180004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241223_180004-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241224_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-24 12:00:22.362165
+Config  : ./mysite.local/private/backups/20241224_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241224_120002-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241226_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-26 12:00:20.483843
+Config  : ./mysite.local/private/backups/20241226_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241226_120004-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241229_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-29 12:00:16.501955
+Config  : ./mysite.local/private/backups/20241229_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241229_120005-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241230_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-30 12:00:13.307940
+Config  : ./mysite.local/private/backups/20241230_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241230_120005-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20241231_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2024-12-31 12:00:15.943800
+Config  : ./mysite.local/private/backups/20241231_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20241231_120002-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250102_120010-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-01-02 12:00:26.146080
+Config  : ./mysite.local/private/backups/20250102_120010-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250102_120010-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250105_120006-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-01-05 12:01:35.509485
+Config  : ./mysite.local/private/backups/20250105_120006-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250105_120006-mysite_local-database.sql.gz         2.8MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250108_120006-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-01-08 12:00:13.707041
+Config  : ./mysite.local/private/backups/20250108_120006-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250108_120006-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250114_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-01-14 12:00:46.529915
+Config  : ./mysite.local/private/backups/20250114_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250114_120004-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250206_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-02-06 12:00:19.074412
+Config  : ./mysite.local/private/backups/20250206_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250206_120005-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250303_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-03-03 12:00:15.611226
+Config  : ./mysite.local/private/backups/20250303_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250303_120004-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250304_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-03-04 12:00:12.633161
+Config  : ./mysite.local/private/backups/20250304_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250304_120004-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250306_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-03-06 12:00:16.440770
+Config  : ./mysite.local/private/backups/20250306_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250306_120001-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250421_120132-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-04-21 12:05:19.292950
+Config  : ./mysite.local/private/backups/20250421_120132-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250421_120132-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250422_120018-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-04-22 12:12:32.056362
+Config  : ./mysite.local/private/backups/20250422_120018-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250422_120018-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250423_121136-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-04-23 13:33:23.542309
+Config  : ./mysite.local/private/backups/20250423_121136-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250423_121136-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250424_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-04-24 12:00:08.715443
+Config  : ./mysite.local/private/backups/20250424_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250424_120002-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250427_120012-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-04-27 12:01:16.738652
+Config  : ./mysite.local/private/backups/20250427_120012-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250427_120012-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250526_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-05-26 12:00:06.773186
+Config  : ./mysite.local/private/backups/20250526_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250526_120001-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250529_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-05-29 12:00:19.489468
+Config  : ./mysite.local/private/backups/20250529_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250529_120003-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250601_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-01 12:00:10.389255
+Config  : ./mysite.local/private/backups/20250601_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250601_120001-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250603_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-03 12:00:24.658814
+Config  : ./mysite.local/private/backups/20250603_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250603_120002-mysite_local-database.sql.gz         2.7MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250612_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-12 12:00:12.292637
+Config  : ./mysite.local/private/backups/20250612_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250612_120002-mysite_local-database.sql.gz         4.2MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250616_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-16 12:00:29.117849
+Config  : ./mysite.local/private/backups/20250616_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250616_120001-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250617_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-17 12:00:10.804682
+Config  : ./mysite.local/private/backups/20250617_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250617_120003-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250618_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-18 12:00:13.954612
+Config  : ./mysite.local/private/backups/20250618_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250618_120004-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250618_180002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-18 18:00:20.848760
+Config  : ./mysite.local/private/backups/20250618_180002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250618_180002-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250619_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-19 12:00:21.023317
+Config  : ./mysite.local/private/backups/20250619_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250619_120003-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250622_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-22 12:00:12.246107
+Config  : ./mysite.local/private/backups/20250622_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250622_120001-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250624_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-24 12:00:11.148882
+Config  : ./mysite.local/private/backups/20250624_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250624_120001-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250625_120012-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-25 12:00:42.443833
+Config  : ./mysite.local/private/backups/20250625_120012-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250625_120012-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250629_120005-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-06-29 12:01:14.786574
+Config  : ./mysite.local/private/backups/20250629_120005-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250629_120005-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250701_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-01 12:00:10.898423
+Config  : ./mysite.local/private/backups/20250701_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250701_120001-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250702_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-02 12:00:13.936701
+Config  : ./mysite.local/private/backups/20250702_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250702_120002-mysite_local-database.sql.gz         4.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250703_120011-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-03 12:00:25.987458
+Config  : ./mysite.local/private/backups/20250703_120011-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250703_120011-mysite_local-database.sql.gz         4.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250710_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-10 12:00:19.037346
+Config  : ./mysite.local/private/backups/20250710_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250710_120002-mysite_local-database.sql.gz         5.2MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250713_120003-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-13 12:01:02.266023
+Config  : ./mysite.local/private/backups/20250713_120003-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250713_120003-mysite_local-database.sql.gz         5.2MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250715_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-15 12:00:16.516695
+Config  : ./mysite.local/private/backups/20250715_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250715_120002-mysite_local-database.sql.gz         5.3MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250720_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-20 12:00:15.389634
+Config  : ./mysite.local/private/backups/20250720_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250720_120002-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250727_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-07-27 12:01:16.705978
+Config  : ./mysite.local/private/backups/20250727_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250727_120002-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250806_120007-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-06 12:01:39.182042
+Config  : ./mysite.local/private/backups/20250806_120007-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250806_120007-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250810_120009-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-10 12:00:31.844639
+Config  : ./mysite.local/private/backups/20250810_120009-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250810_120009-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250812_120004-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-12 12:00:28.181688
+Config  : ./mysite.local/private/backups/20250812_120004-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250812_120004-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250814_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-14 12:00:32.933155
+Config  : ./mysite.local/private/backups/20250814_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250814_120002-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250818_120001-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-18 12:00:18.537312
+Config  : ./mysite.local/private/backups/20250818_120001-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250818_120001-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250820_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-08-20 12:00:13.416681
+Config  : ./mysite.local/private/backups/20250820_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250820_120002-mysite_local-database.sql.gz         5.4MiB
+Backup for Site mysite.local has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_5fd3f86569fc7fc2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _5fd3f86569fc7fc2 | /usr/bin/gzip >> ./mysite.local/private/backups/20250901_120002-mysite_local-database.sql.gz
+
+Backup Summary for mysite.local at 2025-09-01 12:00:11.688992
+Config  : ./mysite.local/private/backups/20250901_120002-mysite_local-site_config_backup.json 183.0B
+Database: ./mysite.local/private/backups/20250901_120002-mysite_local-database.sql.gz         3.3MiB
+Backup for Site mysite.local has been successfully completed

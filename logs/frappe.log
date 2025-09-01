@@ -1,0 +1,43 @@
+2025-05-26 11:47:59,710 ERROR frappe Failed to run after request hook
+Site: mysite.local
+Form Dict: {'cmd': 'login', 'usr': 'ishaq.quttaineh@focuskm.com', 'pwd': '********'}
+Traceback (most recent call last):
+  File "/home/admin/frappe-bench/apps/frappe/frappe/app.py", line 146, in application
+    run_after_request_hooks(request, response)
+  File "/home/admin/frappe-bench/apps/frappe/frappe/app.py", line 162, in run_after_request_hooks
+    frappe.call(after_request_task, response=response, request=request)
+  File "/home/admin/frappe-bench/apps/frappe/frappe/__init__.py", line 1775, in call
+    return fn(*args, **newargs)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/frappe-bench/apps/insights/insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.py", line 230, in after_request
+    for db in frappe.local.insights_db_connections.values():
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/frappe-bench/env/lib/python3.12/site-packages/werkzeug/local.py", line 88, in __getattr__
+    raise AttributeError(name)
+AttributeError: insights_db_connections
+2025-05-26 11:48:19,897 ERROR frappe Failed to run after request hook
+Site: mysite.local
+Form Dict: {'cmd': 'login', 'usr': 'administrator', 'pwd': '********'}
+Traceback (most recent call last):
+  File "/home/admin/frappe-bench/apps/frappe/frappe/app.py", line 146, in application
+    run_after_request_hooks(request, response)
+  File "/home/admin/frappe-bench/apps/frappe/frappe/app.py", line 162, in run_after_request_hooks
+    frappe.call(after_request_task, response=response, request=request)
+  File "/home/admin/frappe-bench/apps/frappe/frappe/__init__.py", line 1775, in call
+    return fn(*args, **newargs)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/frappe-bench/apps/insights/insights/insights/doctype/insights_data_source_v3/insights_data_source_v3.py", line 230, in after_request
+    for db in frappe.local.insights_db_connections.values():
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/admin/frappe-bench/env/lib/python3.12/site-packages/werkzeug/local.py", line 88, in __getattr__
+    raise AttributeError(name)
+AttributeError: insights_db_connections
+2025-07-02 18:49:46,636 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'cmd': 'bnk.bnk.doctype.account_swift.account_swift.get_msg_id_from_xml'}
+2025-07-02 18:54:06,916 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'message_id': 'R33833621/950', 'cmd': 'bnk.bnk.doctype.account_swift.account_swift.generate_staged_rtgs'}
+2025-07-02 18:54:13,925 ERROR frappe New Exception collected in error log
+Site: mysite.local
+Form Dict: {'message_id': 'R33833621/950', 'cmd': 'bnk.bnk.doctype.account_swift.account_swift.generate_staged_rtgs'}

@@ -1,0 +1,111 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.43.0"
+    },
+    "payments": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "8b57e6d919908203785a82e49f4cc70ab6327896",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    },
+    "erpnext": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "05db28c64f74bf95a1cd8a9d6a3e6ee782034d49",
+            "branch": "version-15"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "15.38.0"
+    },
+    "hrms": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "9c42743364536227a8745e3ddd0230ea0bf84a68",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "16.0.0-dev"
+    },
+    "project_module": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "6056509b672189ae23dd2ebc64e61db44fa6e9c7",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 5,
+        "version": "0.0.1"
+    },
+    "insights": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "a95424c46977edd55dfe43a9aec86b4402a6ebbc",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 6,
+        "version": "3.0.0"
+    },
+    "proposal": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "5e9d61c86a3cc22806548554a3d8119cdcbbf972",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 7,
+        "version": "0.0.1"
+    },
+    "amc": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "640ebc4a5142ba274029065e88bdc9ef619d0802",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 8,
+        "version": "0.0.1"
+    },
+    "ai": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "f9964dd827fced7b3808769d056b212820904218",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 9,
+        "version": "0.0.1"
+    },
+    "it_change_management": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "16c554e40994288a83312a5f74c740c2765441d2",
+            "branch": "feature/dynamic-script-creation"
+        },
+        "required": [],
+        "idx": 11,
+        "version": "0.0.1"
+    },
+    "bnk": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "59ee66c6c7480cf80a644e0c71c4ff3d11e5fe24",
+            "branch": "main"
+        },
+        "required": [],
+        "idx": 11,
+        "version": "0.0.1"
+    }
+}

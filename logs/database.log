@@ -1,0 +1,282 @@
+2025-08-21 13:31:42,381 WARNING database DDL Query made to DB:
+CREATE PROCEDURE `generate_reccrsheet_sp`(
+    IN p_account_number VARCHAR(255),
+    IN p_book_date DATE,
+    IN p_account_reconciliation VARCHAR(255)
+)
+BEGIN
+    DECLARE v_row_count INT;
+    DECLARE v_start_time DATETIME DEFAULT NOW();
+
+        -- Declare an exit handler for transaction rollback
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;  -- Re-raise the error to the calling application
+    END;
+    
+    -- Start transaction
+    START TRANSACTION;
+    SET SQL_BIG_SELECTS=1;
+    SET SQL_SAFE_UPDATES=0;  -- Temporarily disable safe update mode    
+    -- First clear existing records
+    DELETE FROM `tabRecCrSheet` 
+    WHERE `account_reconciliation` = p_account_reconciliation
+    AND `account_reconciliation` IS NOT NULL; -- This satisfies safe update mode
+    
+    -- Insert directly from the query results with transformations
+    INSERT INTO `tabRecCrSheet` (
+        `name`,
+        `account_reconciliation`,
+        `account_number`,
+        `recid`,
+        `account_statement`,
+        `cbj_reference`,
+        `narrative`,
+        `suggested_reference`,
+        `description`,
+        `record_link`,
+        `co_code`,
+        `value_date`,
+        `reconciliation_status`,
+        `match_type`,
+        `date_time`,
+        `booking_date`,
+        `color_indicator`,
+        `trans_reference`,
+        `debit_lcy`,
+        `instruction_id`,
+        `credit_amount_for_party`,
+        `transaction_id`,
+        `account_swift`,
+        `session_id`,
+        `swift_type`,
+        `end_to_end_id`,
+        `local_instrument`,
+        `swift_record_link`,
+        `bic`,
+        `transaction_code`,
+        `book_date`,
+        `difference`,
+        `creation`,
+        `modified`,
+        `owner`,
+        `modified_by`
+        )
+    WITH params AS (
+        SELECT 
+            p_account_number AS account_number,
+            p_book_date AS booking_date
+    ),
+    matched_refs AS (
+        SELECT 
+            t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+            t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+            t1.color_indicator, t1.trans_reference, t1.debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+            t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,t2.local_instrument,
+            t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+            "Reconciled" AS reconciliation_status,
+            'reference_match' AS match_type,
+            ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+            ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+        FROM
+            `tabStagedBkStmt` t1
+        JOIN `tabStagedSwift` t2 ON (
+            (t1.debit_lcy = t2.credit_amount_for_party )
+            AND (
+                t1.trans_reference = t2.instruction_id OR
+                t1.trans_reference = t2.transaction_id OR
+                t1.cbj_reference = t2.instruction_id  OR
+                t1.description = t2.instruction_id   OR
+                t1.narrative = t2.instruction_id   OR
+                t1.trans_reference = t2.end_to_end_id 
+            )
+            )
+        CROSS JOIN params p
+        WHERE 
+            t1.debit_lcy <> 0
+            AND t1.account_number = p.account_number
+            AND t2.credit_amount_for_party <> 0
+            AND t2.account_number = p.account_number
+    ),
+    -- matched_amounts AS (
+    --     SELECT 
+    --         t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+    --         t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+    --         t1.color_indicator, t1.trans_reference, t1.debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+    --         t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,
+    --         t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+    --         "Reconciled" AS reconciliation_status,
+    --         'amount_match' AS match_type,
+    --         ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+    --         ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+    --     FROM
+    --         `tabStagedBkStmt` t1
+    --     JOIN `tabStagedSwift` t2 ON (
+    --         t1.debit_lcy = t2.credit_amount_for_party  
+    --         AND t2.transaction_code IN ('971', '202')
+    --     )
+    --     CROSS JOIN params p
+    --     WHERE 
+    --         t1.debit_lcy <> 0
+    --         AND t1.account_number = p.account_number
+    --         AND t2.credit_amount_for_party <> 0
+    --         AND t2.account_number = p.account_number
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    -- ),
+    unmatched_swift AS (
+        SELECT 
+            NULL AS recid, NULL AS account_statement, NULL AS cbj_reference, NULL AS narrative,
+            NULL AS suggested_reference, NULL AS description, NULL AS record_link, NULL AS co_code,
+            NULL AS value_date, NULL AS date_time, NULL AS booking_date, NULL AS color_indicator,
+            NULL AS trans_reference, 0 AS debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+            t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,t2.local_instrument,
+            t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+            NULL AS reconciliation_status,
+            'unmatched_swift' AS match_type
+        FROM `tabStagedSwift` t2
+        CROSS JOIN params p
+        WHERE 
+            t2.account_number = p.account_number
+            AND t2.credit_amount_for_party <> 0
+            -- CRITICAL: Exclude records from BOTH reference and amount matches
+          AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+          )
+        --   AND NOT EXISTS (
+        --       SELECT 1 FROM matched_amounts ma 
+        --       WHERE ma.swift_record_link = t2.swift_record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+        --   )
+    ),
+    unmatched_bank AS (
+        SELECT 
+            t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+            t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+            t1.color_indicator, t1.trans_reference, t1.debit_lcy,            
+            NULL AS instruction_id, 
+            0 AS credit_amount_for_party, 
+            NULL AS transaction_id, 
+            NULL AS account_swift, 
+            NULL AS session_id, 
+            NULL AS swift_type, 
+            NULL AS end_to_end_id,
+            NULL As local_instrument,
+            NULL AS swift_record_link, 
+            NULL AS bic, 
+            NULL AS transaction_code, 
+            NULL AS book_date,
+            NULL AS reconciliation_status,
+            'unmatched_bank' AS match_type
+        FROM `tabStagedBkStmt` t1
+        CROSS JOIN params p
+        WHERE 
+            t1.account_number = p.account_number
+            AND t1.debit_lcy <> 0
+            -- CRITICAL: Exclude records from BOTH reference and amount matches
+            AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+            )
+            -- AND NOT EXISTS (
+            --     SELECT 1 FROM matched_amounts ma 
+            --     WHERE ma.record_link = t1.record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+            -- )
+    )
+    SELECT 
+        CONCAT(p_account_number, '-REC-', p_book_date, '-', LPAD(ROW_NUMBER() OVER (), 6, '0')) AS `name`,
+        p_account_reconciliation AS `account_reconciliation`,
+        p_account_number AS `account_number`,
+        recid,
+        account_statement,
+        cbj_reference,
+        narrative,
+        suggested_reference,
+        description,
+        record_link,
+        co_code,
+        value_date,
+        reconciliation_status,
+        match_type,
+        date_time,
+        booking_date,
+        color_indicator,
+        trans_reference,
+        debit_lcy,
+        instruction_id,
+        credit_amount_for_party,
+        transaction_id,
+        account_swift,
+        session_id,
+        swift_type,
+        end_to_end_id,
+        local_instrument,
+        swift_record_link,
+        bic,
+        transaction_code,
+        book_date,
+        (credit_amount_for_party - debit_lcy) AS `difference`,
+        NOW() AS `creation`,
+        NOW() AS `modified`,
+        'Administrator' AS `owner`,
+        'Administrator' AS `modified_by`
+    FROM (
+        -- Your final UNION ALL query from the original procedure
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument, swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM matched_refs WHERE rn_bk = 1 AND rn_swift = 1
+    --     UNION ALL
+    --     SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    -- description, record_link, co_code, value_date, reconciliation_status, 
+    -- date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    -- instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    -- session_id, swift_type, end_to_end_id, swift_record_link, bic, 
+    -- transaction_code, book_date, match_type FROM matched_amounts WHERE rn_bk = 1 AND rn_swift = 1
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_swift
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_bank
+    ) AS final_data
+    ORDER BY
+        COALESCE(debit_lcy, credit_amount_for_party),
+        COALESCE(trans_reference, instruction_id);
+    
+    -- SET v_row_count = ROW_COUNT();
+    
+    -- -- Log performance
+    -- INSERT INTO `tabPerformanceLog` (
+    --     `name`, `creation`, `modified`, `owner`, `modified_by`,
+    --     `procedure_name`, `execution_time_ms`, `rows_processed`, `parameters`
+    -- )
+    -- VALUES (
+    --     CONCAT('rec-', UUID_SHORT()),
+    --     NOW(), NOW(), 'Administrator', 'Administrator',
+    --     'generate_reccrsheet_sp',
+    --     TIMESTAMPDIFF(MICROSECOND, v_start_time, NOW()) / 1000,
+    --     v_row_count,
+    --     CONCAT(p_account_number, '|', p_book_date, '|', p_account_reconciliation)
+    -- );
+        -- Re-enable safe update mode
+    SET SQL_SAFE_UPDATES=1;
+    COMMIT;
+END;

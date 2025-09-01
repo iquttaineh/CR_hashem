@@ -1,0 +1,1392 @@
+2025-08-21 13:22:24,048 WARNING database DDL Query made to DB:
+create table `tabaccount_swift` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`attachment_file` text,
+`loaded_successfully` int(1) not null default 0,
+`rules_check_successfully` int(1) not null default 0,
+`staged_rtgs_generated_successfully` int(1) not null default 0,
+`staged_ach_generated_successfully` int(1) not null default 0,
+`message_id_matched` int(1) not null default 0,
+`account_number_matched` int(1) not null default 0,
+`book_date_matched` int(1) not null default 0,
+`record_count_match` int(1) not null default 0,
+`balance_check` int(1) not null default 0,
+`message_id` varchar(140) unique,
+`previous_session` varchar(140),
+`swift_type` varchar(140),
+`prev_session_opening_balance` decimal(21,9) not null default 0,
+`number_of_records` int(11) not null default 0,
+`prev_session_close_balance` decimal(21,9) not null default 0,
+`session_number` varchar(140),
+`opening_balance` decimal(21,9) not null default 0,
+`closing_balance` decimal(21,9) not null default 0,
+`opening_crdt_dbit` varchar(140),
+`closing_crdt_dbit` varchar(140),
+`opening_date` varchar(140),
+`closing_date` varchar(140),
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,402 WARNING database DDL Query made to DB:
+create table `tabBkToCstmr` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`message_id` varchar(140),
+`cre_dt_tm` datetime(6),
+`stmt_id` varchar(140),
+`reconciliation_status` varchar(140) default 'Not Reconciled',
+`account_reconciliation` varchar(140),
+`elctrnc_seq_nb` varchar(140),
+`stmt_dt_tm` datetime(6),
+`pg_nb` int(11) not null default 0,
+`last_pg_ind` int(1) not null default 0,
+`acct_iban` varchar(140),
+`account_number` varchar(140),
+`swift_type` varchar(140),
+`acct_othr_id` varchar(140),
+`acct_ccy` varchar(140),
+`bic` varchar(140),
+`openning_cd` varchar(140),
+`openning_amt` decimal(21,9) not null default 0,
+`openning_cdtdbtind` varchar(140) default 'CRDT',
+`opening_dt` date,
+`closing_cd` varchar(140),
+`closing_amt` decimal(21,9) not null default 0,
+`closing_cdtdbtind` varchar(140) default 'CRDT',
+`closing_dt` date,
+`ttl_ntries_nb` int(11) not null default 0,
+`ttl_ntries_sum` decimal(21,9) not null default 0,
+`ttl_net_ntry_amt` decimal(21,9) not null default 0,
+`ttl_net_ntry_cdt_dbt_ind` varchar(140),
+`ttl_cdt_ntries_nb` int(11) not null default 0,
+`ttl_cdt_ntries_sum` decimal(21,9) not null default 0,
+`ttl_dbt_ntries_nb` int(11) not null default 0,
+`ttl_dbt_ntries_sum` decimal(21,9) not null default 0,
+`ntryref` int(11) not null default 0,
+`amt` decimal(21,9) not null default 0,
+`ccy` varchar(140),
+`cd_ind` varchar(140),
+`sts` varchar(140),
+`book_date` datetime(6),
+`val_dt` date,
+`acct_ref` varchar(140),
+`tx_cd` varchar(140),
+`b_msg_id` varchar(140),
+`num_txs` int(11) not null default 0,
+`ttl_amt` decimal(21,9) not null default 0,
+`cd_ind_bch` varchar(140),
+`instr_id` varchar(140),
+`end_id` varchar(140),
+`uetr` varchar(140),
+`tx_id` varchar(140),
+`clr_ref` varchar(140),
+`tx_amt` decimal(21,9) not null default 0,
+`tx_ccy` varchar(140),
+`tx_cd_ind` varchar(140),
+`instg_bic` varchar(140),
+`instd_bic` varchar(140),
+`rel_agent_tp` varchar(140),
+`rel_agent_bic` varchar(140),
+`rel_agent_id` varchar(140),
+`rel_agent_schm` varchar(140),
+`credit_rel_agent_tp` varchar(140),
+`credit_rel_agent_bic` varchar(140),
+`credit_rel_agent_id` varchar(140),
+`credit_rel_agent_schm` varchar(140),
+`lcl_instrm` varchar(140),
+`tx_purp` varchar(140),
+`addtl_stmt_inf` text,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index `reconciliation_status`(`reconciliation_status`),
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,493 WARNING database DDL Query made to DB:
+create table `tabStagedACH` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`book_date` date,
+`account_swift` varchar(140),
+`swift_type` varchar(140),
+`swift_record_link` varchar(140),
+`bic` varchar(140),
+`transaction_code` varchar(140),
+`instruction_id` varchar(140),
+`session_id` varchar(140),
+`end_to_end_id` varchar(140),
+`clr_ref` int(11) not null default 0,
+`transaction_id` varchar(140),
+`debit_amount_from_party` decimal(21,9) not null default 0,
+`credit_amount_for_party` decimal(21,9) not null default 0,
+`running_total` decimal(21,9) not null default 0,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,587 WARNING database DDL Query made to DB:
+create table `tabStagedRTGS` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`book_date` date,
+`account_swift` varchar(140),
+`swift_type` varchar(140),
+`swift_record_link` varchar(140),
+`bic` varchar(140),
+`transaction_code` varchar(140),
+`instruction_id` varchar(140),
+`session_id` varchar(140),
+`end_to_end_id` varchar(140),
+`transaction_id` varchar(140),
+`debit_amount_from_party` decimal(21,9) not null default 0,
+`credit_amount_for_party` decimal(21,9) not null default 0,
+`running_total` decimal(21,9) not null default 0,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,744 WARNING database DDL Query made to DB:
+create table `tabRecDrSheet` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`book_date` varchar(140),
+`account_reconciliation` varchar(140),
+`debit_amount_from_party` decimal(21,9) not null default 0,
+`difference` decimal(21,9) not null default 0,
+`credit_lcy` decimal(21,9) not null default 0,
+`account_swift` varchar(140),
+`instruction_id` varchar(140),
+`session_id` varchar(140),
+`swift_type` varchar(140),
+`end_to_end_id` varchar(140),
+`local_instrument` varchar(140),
+`swift_record_link` varchar(140),
+`transaction_id` varchar(140),
+`bic` varchar(140),
+`transaction_code` varchar(140),
+`recid` varchar(140),
+`account_statement` varchar(140),
+`cbj_reference` varchar(140),
+`narrative` varchar(140),
+`suggested_reference` varchar(140),
+`description` varchar(140),
+`record_link` varchar(140),
+`co_code` varchar(140),
+`value_date` varchar(140),
+`reconciliation_status` varchar(140) default '0',
+`date_time` varchar(140),
+`booking_date` varchar(140),
+`trans_reference` varchar(140),
+`color_indicator` varchar(140),
+`match_type` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,833 WARNING database DDL Query made to DB:
+create table `tabBkStmt` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`recid` varchar(22),
+`description` varchar(140),
+`debit_lcy` decimal(21,9) not null default 0,
+`date_time` datetime(6),
+`account_statement` varchar(140),
+`booking_date` date,
+`cbj_reference` varchar(140),
+`credit_lcy` decimal(21,9) not null default 0,
+`co_code` varchar(140),
+`account_reconciliation` varchar(140),
+`trans_reference` varchar(140),
+`value_date` date,
+`running_total` decimal(21,9) not null default 0,
+`suggested_reference` varchar(140),
+`reconciliation_status` varchar(140) default 'Not Reconciled',
+`narrative` varchar(140),
+`account_number` varchar(140),
+`currency` varchar(140),
+`color_indicator` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index `description`(`description`),
+index `debit_lcy`(`debit_lcy`),
+index `booking_date`(`booking_date`),
+index `cbj_reference`(`cbj_reference`),
+index `credit_lcy`(`credit_lcy`),
+index `trans_reference`(`trans_reference`),
+index `value_date`(`value_date`),
+index `running_total`(`running_total`),
+index `reconciliation_status`(`reconciliation_status`),
+index `narrative`(`narrative`),
+index `account_number`(`account_number`),
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,918 WARNING database DDL Query made to DB:
+create table `tabthey_credit_we_donot_debit` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`date` date,
+`transaction_id` varchar(140),
+`narrative` varchar(140),
+`amount` decimal(21,9) not null default 0,
+`offset` varchar(140),
+`justification` text,
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:24,988 WARNING database DDL Query made to DB:
+create table `tabStagedBkStmt` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`recid` varchar(140),
+`description` varchar(140),
+`debit_lcy` decimal(21,9) not null default 0,
+`date_time` datetime(6),
+`account_statement` varchar(140),
+`record_link` varchar(140),
+`booking_date` date,
+`cbj_reference` varchar(140),
+`credit_lcy` decimal(21,9) not null default 0,
+`co_code` varchar(140),
+`account_reconciliation` varchar(140),
+`trans_reference` varchar(140),
+`value_date` date,
+`running_total` decimal(21,9) not null default 0,
+`suggested_reference` varchar(140),
+`reconciliation_status` varchar(140),
+`narrative` varchar(140),
+`account_number` varchar(140),
+`currency` varchar(140),
+`color_indicator` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:22:25,146 WARNING database DDL Query made to DB:
+create table `tabaccount_reconcilliation` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`swift_files_loaded` int(1) not null default 0,
+`bank_statement_files_loaded` int(1) not null default 0,
+`staged_swift_loaded` int(1) not null default 0,
+`staged_bank_statement_loaded` int(1) not null default 0,
+`dr_sheet_loaded` int(1) not null default 0,
+`cr_sheet_loaded` int(1) not null default 0,
+`book_date` date,
+`execution_time` datetime(6),
+`jab_logo` text,
+`transactions_record_total_amount` varchar(140),
+`inward_cilq_amount` varchar(140),
+`sub_we_debitthey_do_not_credit` varchar(140),
+`total_we_debitthey_do_not_credit` varchar(140),
+`total_they_debitwe_do_not_credit` varchar(140),
+`balance_credit` varchar(140),
+`swift_count` varchar(140),
+`accstmt_count` varchar(140),
+`accstmt_amount` varchar(140),
+`outward_cilq_amount` varchar(140),
+`sub_we_creditthey_do_not_debit` varchar(140),
+`total_we_creditthey_do_not_debit` varchar(140),
+`total_they_creditwe_do_not_debit` varchar(140),
+`balance_debit` varchar(140),
+`balance` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,116 WARNING database DDL Query made to DB:
+ALTER TABLE `tabaccount_reconcilliation` ADD INDEX `creation`(`creation`)
+2025-08-21 13:25:29,424 WARNING database DDL Query made to DB:
+create table `tabRecCrSheet` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`book_date` varchar(140),
+`account_reconciliation` varchar(140),
+`credit_amount_for_party` decimal(21,9) not null default 0,
+`difference` decimal(21,9) not null default 0,
+`debit_lcy` decimal(21,9) not null default 0,
+`account_swift` varchar(140),
+`instruction_id` varchar(140),
+`session_id` varchar(140),
+`swift_type` varchar(140),
+`end_to_end_id` varchar(140),
+`local_instrument` varchar(140),
+`swift_record_link` varchar(140),
+`transaction_id` varchar(140),
+`bic` varchar(140),
+`transaction_code` varchar(140),
+`recid` varchar(140),
+`account_statement` varchar(140),
+`cbj_reference` varchar(140),
+`narrative` varchar(140),
+`suggested_reference` varchar(140),
+`description` varchar(140),
+`record_link` varchar(140),
+`co_code` varchar(140),
+`value_date` varchar(140),
+`reconciliation_status` varchar(140),
+`date_time` varchar(140),
+`booking_date` varchar(140),
+`trans_reference` varchar(140),
+`color_indicator` varchar(140),
+`match_type` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,494 WARNING database DDL Query made to DB:
+create table `tabwe_credit_they_donot_debit` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`date` date,
+`transaction_id` varchar(140),
+`narrative` varchar(140),
+`amount` decimal(21,9) not null default 0,
+`offset` varchar(140),
+`justification` text,
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,570 WARNING database DDL Query made to DB:
+create table `tabreconciled_records` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`reconciliation_id` varchar(140),
+`core_bank_record_id` varchar(140),
+`account_number` varchar(140),
+`swift_record_id` varchar(140),
+`booking_date` varchar(140),
+`execution_date_time` datetime(6),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,652 WARNING database DDL Query made to DB:
+create table `tabresidual_bkstmt` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`recid` varchar(22),
+`description` varchar(140),
+`debit_lcy` decimal(21,9) not null default 0,
+`date_time` datetime(6),
+`account_statement` varchar(140),
+`booking_date` date,
+`cbj_reference` varchar(140),
+`credit_lcy` decimal(21,9) not null default 0,
+`co_code` varchar(140),
+`trans_reference` varchar(140),
+`value_date` date,
+`running_total` decimal(21,9) not null default 0,
+`suggested_reference` varchar(140),
+`reconciliation_status` varchar(140),
+`narrative` varchar(140),
+`account_number` varchar(140),
+`currency` varchar(140),
+`color_indicator` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,731 WARNING database DDL Query made to DB:
+create table `tabkkk` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`docu_no` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,872 WARNING database DDL Query made to DB:
+create table `tabaccount_statement` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`attachment_file` text,
+`loaded_successfully` int(1) not null default 0,
+`open_balance_correctness_check` int(1) not null default 0,
+`sanity_check` int(1) not null default 0,
+`consistancy_check` int(1) not null default 0,
+`staged_statement_created` int(1) not null default 0,
+`number_of_records` varchar(140),
+`previous_day_account_statement` varchar(140),
+`previous_day_closing_balance` decimal(21,9) not null default 0,
+`opening_balance` decimal(21,9) not null default 0,
+`closing_balance` decimal(21,9) not null default 0,
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:29,948 WARNING database DDL Query made to DB:
+create table `tabwe_debit_they_donot_credit` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`date` date,
+`transaction_id` varchar(140),
+`narrative` varchar(140),
+`amount` decimal(21,9) not null default 0,
+`offset` varchar(140),
+`justification` text,
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:30,025 WARNING database DDL Query made to DB:
+create table `tabthey_debit_we_donot_credit` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`date` date,
+`transaction_id` varchar(140),
+`narrative` varchar(140),
+`amount` decimal(21,9) not null default 0,
+`offset` varchar(140),
+`justification` text,
+parent varchar(140),
+parentfield varchar(140),
+parenttype varchar(140),
+index parent(parent))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:30,104 WARNING database DDL Query made to DB:
+create table `tabAccount Statement Business Rule` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`narrative` varchar(140),
+`trans_reference` varchar(140),
+`cbj_reference` varchar(140),
+`suggested_reference` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:30,259 WARNING database DDL Query made to DB:
+create table `tabresidual_bktocstmr` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`message_id` varchar(140),
+`cre_dt_tm` datetime(6),
+`stmt_id` varchar(140),
+`elctrnc_seq_nb` varchar(140),
+`stmt_dt_tm` datetime(6),
+`pg_nb` int(11) not null default 0,
+`last_pg_ind` int(1) not null default 0,
+`acct_iban` varchar(140),
+`account_number` varchar(140),
+`swift_type` varchar(140),
+`acct_othr_id` varchar(140),
+`acct_ccy` varchar(140),
+`bic` varchar(140),
+`openning_cd` varchar(140),
+`openning_amt` decimal(21,9) not null default 0,
+`openning_cdtdbtind` varchar(140) default 'CRDT',
+`opening_dt` date,
+`closing_cd` varchar(140),
+`closing_amt` decimal(21,9) not null default 0,
+`closing_cdtdbtind` varchar(140) default 'CRDT',
+`closing_dt` date,
+`ttl_ntries_nb` int(11) not null default 0,
+`ttl_ntries_sum` decimal(21,9) not null default 0,
+`ttl_net_ntry_amt` decimal(21,9) not null default 0,
+`ttl_net_ntry_cdt_dbt_ind` varchar(140),
+`ttl_cdt_ntries_nb` int(11) not null default 0,
+`ttl_cdt_ntries_sum` decimal(21,9) not null default 0,
+`ttl_dbt_ntries_nb` int(11) not null default 0,
+`ttl_dbt_ntries_sum` decimal(21,9) not null default 0,
+`ntryref` int(11) not null default 0,
+`amt` decimal(21,9) not null default 0,
+`ccy` varchar(140),
+`cd_ind` varchar(140),
+`sts` varchar(140),
+`book_date` datetime(6),
+`val_dt` date,
+`acct_ref` varchar(140),
+`tx_cd` varchar(140),
+`b_msg_id` varchar(140),
+`num_txs` int(11) not null default 0,
+`ttl_amt` decimal(21,9) not null default 0,
+`cd_ind_bch` varchar(140),
+`instr_id` varchar(140),
+`end_id` varchar(140),
+`uetr` varchar(140),
+`tx_id` varchar(140),
+`clr_ref` varchar(140),
+`tx_amt` decimal(21,9) not null default 0,
+`tx_ccy` varchar(140),
+`tx_cd_ind` varchar(140),
+`instg_bic` varchar(140),
+`instd_bic` varchar(140),
+`rel_agent_tp` varchar(140),
+`rel_agent_bic` varchar(140),
+`rel_agent_id` varchar(140),
+`rel_agent_schm` varchar(140),
+`credit_rel_agent_tp` varchar(140),
+`credit_rel_agent_bic` varchar(140),
+`credit_rel_agent_id` varchar(140),
+`credit_rel_agent_schm` varchar(140),
+`lcl_instrm` varchar(140),
+`tx_purp` varchar(140),
+`addtl_stmt_inf` text,
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:25:30,365 WARNING database DDL Query made to DB:
+create table `tabStagedSwift` (
+			name varchar(140) primary key,
+			creation datetime(6),
+			modified datetime(6),
+			modified_by varchar(140),
+			owner varchar(140),
+			docstatus int(1) not null default '0',
+			idx int(8) not null default '0',
+			`account_number` varchar(140),
+`book_date` date,
+`account_swift` varchar(140),
+`swift_type` varchar(140),
+`swift_record_link` varchar(140),
+`bic` varchar(140),
+`transaction_code` varchar(140),
+`instruction_id` varchar(140),
+`session_id` varchar(140),
+`end_to_end_id` varchar(140),
+`clr_ref` int(11) not null default 0,
+`transaction_id` varchar(140),
+`local_instrument` varchar(140),
+`debit_amount_from_party` decimal(21,9) not null default 0,
+`credit_amount_for_party` decimal(21,9) not null default 0,
+`running_total` decimal(21,9) not null default 0,
+`account_reconciliation` varchar(140),
+`reconciliation_status` varchar(140),
+`_user_tags` text,
+`_comments` text,
+`_assign` text,
+`_liked_by` text,
+index `account_number`(`account_number`),
+index `book_date`(`book_date`),
+index `account_swift`(`account_swift`),
+index `swift_type`(`swift_type`),
+index `swift_record_link`(`swift_record_link`),
+index `bic`(`bic`),
+index `transaction_code`(`transaction_code`),
+index `instruction_id`(`instruction_id`),
+index `session_id`(`session_id`),
+index `end_to_end_id`(`end_to_end_id`),
+index `clr_ref`(`clr_ref`),
+index `transaction_id`(`transaction_id`),
+index `debit_amount_from_party`(`debit_amount_from_party`),
+index `credit_amount_for_party`(`credit_amount_for_party`),
+index `account_reconciliation`(`account_reconciliation`),
+index modified(modified))
+			ENGINE=InnoDB
+			ROW_FORMAT=DYNAMIC
+			CHARACTER SET=utf8mb4
+			COLLATE=utf8mb4_unicode_ci
+2025-08-21 13:31:42,309 WARNING database DDL Query made to DB:
+DROP PROCEDURE IF EXISTS `generate_recdrsheet_sp`
+2025-08-21 13:31:42,374 WARNING database DDL Query made to DB:
+CREATE PROCEDURE `generate_recdrsheet_sp`(
+    IN p_account_number VARCHAR(255),
+    IN p_book_date DATE,
+    IN p_account_reconciliation VARCHAR(255)
+)
+BEGIN
+    DECLARE v_row_count INT;
+    DECLARE v_start_time DATETIME DEFAULT NOW();
+
+    -- Declare an exit handler for transaction rollback
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;  -- Re-raise the error to the calling application
+    END;
+    
+    -- Start transaction
+    START TRANSACTION;
+    SET SQL_BIG_SELECTS=1;
+    SET SQL_SAFE_UPDATES=0;  -- Temporarily disable safe update mode    
+    
+    -- First clear existing records
+    DELETE FROM `tabRecDrSheet` 
+    WHERE `account_reconciliation` = p_account_reconciliation
+    AND `account_reconciliation` IS NOT NULL;
+    
+    -- Insert directly from the query results with transformations
+    INSERT INTO `tabRecDrSheet` (
+        `name`,
+        `account_reconciliation`,
+        `account_number`,
+        `recid`,
+        `account_statement`,
+        `cbj_reference`,
+        `narrative`,
+        `suggested_reference`,
+        `description`,
+        `record_link`,
+        `co_code`,
+        `value_date`,
+        `reconciliation_status`,
+        `match_type`,
+        `date_time`,
+        `booking_date`,
+        `color_indicator`,
+        `trans_reference`,
+        `credit_lcy`,
+        `instruction_id`,
+        `debit_amount_from_party`,
+        `transaction_id`,
+        `account_swift`,
+        `session_id`,
+        `swift_type`,
+        `end_to_end_id`,
+        `local_instrument`,
+        `swift_record_link`,
+        `bic`,
+        `transaction_code`,
+        `book_date`,
+        `difference`,
+        `creation`,
+        `modified`,
+        `owner`,
+        `modified_by`
+    )
+    WITH params AS (
+        SELECT 
+            p_account_number AS account_number,
+            p_book_date AS booking_date
+    ),
+    matched_refs AS (
+        SELECT
+            t1.recid,
+            t1.account_statement,
+            t1.cbj_reference,
+            t1.narrative,
+            t1.suggested_reference,
+            t1.description,
+            t1.record_link,
+            t1.co_code,
+            t1.value_date,
+            t1.date_time,
+            t1.booking_date,
+            t1.color_indicator,
+            t1.trans_reference,
+            t1.credit_lcy,
+            t2.instruction_id,
+            t2.debit_amount_from_party,
+            t2.transaction_id,
+            t2.account_swift,
+            t2.session_id,
+            t2.swift_type,
+            t2.local_instrument,
+            t2.end_to_end_id,
+            t2.swift_record_link,
+            t2.bic,
+            t2.transaction_code,
+            t2.book_date,
+            "Reconciled" AS reconciliation_status,
+            'reference_match' AS match_type,
+            ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+            ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+        FROM
+            `tabStagedBkStmt` t1
+        JOIN `tabStagedSwift` t2 ON (
+            (t1.credit_lcy = t2.debit_amount_from_party)
+            AND (
+            t1.trans_reference LIKE CONCAT('%', t2.instruction_id, '%') OR
+            t1.trans_reference LIKE CONCAT('%', t2.transaction_id, '%') OR
+            t1.trans_reference LIKE CONCAT('%', t2.end_to_end_id, '%') OR
+            t1.description  LIKE CONCAT('%', t2.instruction_id, '%') OR
+            t1.narrative LIKE CONCAT('%',t2.instruction_id , '%') OR
+            t1.cbj_reference LIKE CONCAT('%',t2.instruction_id, '%'))
+            -- AND t2.transaction_code NOT IN ('971', '202') 
+        )
+        CROSS JOIN params p
+        WHERE 
+            t1.credit_lcy <> 0
+            AND t1.account_number = p.account_number
+            AND t2.debit_amount_from_party <> 0
+            AND t2.account_number = p.account_number
+            AND t2.debit_amount_from_party = t1.credit_lcy
+    ),
+    --     matched_amounts AS (
+    --     SELECT 
+    --         t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+    --         t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+    --         t1.color_indicator, t1.trans_reference, t1.credit_lcy, t2.instruction_id, t2.debit_amount_from_party,
+    --         t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,
+    --         t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+    --         "Reconciled" AS reconciliation_status,
+    --         'amount_match' AS match_type,
+    --         ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+    --         ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+    --     FROM
+    --         `tabStagedBkStmt` t1
+    --     JOIN `tabStagedSwift` t2 ON (
+    --         t1.credit_lcy = t2.debit_amount_from_party  
+    --         AND t2.transaction_code IN ('971', '202')
+    --     )
+    --     CROSS JOIN params p
+    --     WHERE 
+    --         t1.credit_lcy <> 0
+    --         AND t1.account_number = p.account_number
+    --         AND t2.debit_amount_from_party <> 0
+    --         AND t2.account_number = p.account_number
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    -- ),
+    unmatched_swift AS (
+        SELECT
+            NULL AS recid,
+            NULL AS account_statement,
+            NULL AS cbj_reference,
+            NULL AS narrative,
+            NULL AS suggested_reference,
+            NULL AS description,
+            NULL AS record_link,
+            NULL AS co_code,
+            NULL AS value_date,
+            NULL AS date_time,
+            NULL AS booking_date,
+            NULL AS color_indicator,
+            NULL AS trans_reference,
+            0 AS credit_lcy,
+            t2.instruction_id,
+            t2.debit_amount_from_party,
+            t2.transaction_id,
+            t2.account_swift,
+            t2.session_id,
+            t2.swift_type,
+            t2.end_to_end_id,
+            t2.local_instrument,
+            t2.swift_record_link,
+            t2.bic,
+            t2.transaction_code,
+            t2.book_date,
+            NULL AS reconciliation_status,
+            'unmatched_swift' AS match_type
+        FROM `tabStagedSwift` t2
+        CROSS JOIN params p
+        WHERE 
+            t2.account_number = p.account_number
+            AND t2.debit_amount_from_party <> 0
+          AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+          )
+        --   AND NOT EXISTS (
+        --       SELECT 1 FROM matched_amounts ma 
+        --       WHERE ma.swift_record_link = t2.swift_record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+        --   )
+    ),
+    unmatched_bank AS (
+        SELECT 
+            t1.recid,
+            t1.account_statement,
+            t1.cbj_reference,
+            t1.narrative,
+            t1.suggested_reference,
+            t1.description,
+            t1.record_link,
+            t1.co_code,
+            t1.value_date,
+            t1.date_time,
+            t1.booking_date,
+            t1.color_indicator,
+            t1.trans_reference,
+            t1.credit_lcy,
+            NULL AS instruction_id,
+            0 AS debit_amount_from_party,
+            NULL AS transaction_id,
+            NULL AS account_swift,
+            NULL AS session_id,
+            NULL AS swift_type,
+            NULL AS end_to_end_id,
+            NULL AS local_instrument,
+            NULL AS swift_record_link,
+            NULL AS bic,
+            NULL AS transaction_code,
+            NULL AS book_date,
+            NULL AS reconciliation_status,
+            'unmatched_bank' AS match_type
+        FROM `tabStagedBkStmt` t1
+        CROSS JOIN params p
+        WHERE 
+            t1.account_number = p.account_number
+            AND t1.credit_lcy <> 0
+            AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+            )
+            -- AND NOT EXISTS (
+            --     SELECT 1 FROM matched_amounts ma 
+            --     WHERE ma.record_link = t1.record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+            -- )
+    )
+    SELECT 
+        CONCAT(p_account_number, '-REC-', p_book_date, '-', LPAD(ROW_NUMBER() OVER (), 6, '0')) AS `name`,
+        p_account_reconciliation AS `account_reconciliation`,
+        p_account_number AS `account_number`,
+        recid,
+        account_statement,
+        cbj_reference,
+        narrative,
+        suggested_reference,
+        description,
+        record_link,
+        co_code,
+        value_date,
+        reconciliation_status,
+        match_type,
+        date_time,
+        booking_date,
+        color_indicator,
+        trans_reference,
+        credit_lcy,
+        instruction_id,
+        debit_amount_from_party,
+        transaction_id,
+        account_swift,
+        session_id,
+        swift_type,
+        end_to_end_id,
+        local_instrument,
+        swift_record_link,
+        bic,
+        transaction_code,
+        book_date,
+        (debit_amount_from_party - credit_lcy) AS `difference`,
+        NOW() AS `creation`,
+        NOW() AS `modified`,
+        'Administrator' AS `owner`,
+        'Administrator' AS `modified_by`
+    FROM (
+        -- Your final UNION ALL query from the original procedure
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, credit_lcy, 
+    instruction_id, debit_amount_from_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM matched_refs WHERE rn_bk = 1 AND rn_swift = 1
+    --     UNION ALL
+    --     SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    -- description, record_link, co_code, value_date, reconciliation_status, 
+    -- date_time, booking_date, color_indicator, trans_reference, credit_lcy, 
+    -- instruction_id, debit_amount_from_party, transaction_id, account_swift, 
+    -- session_id, swift_type, end_to_end_id, swift_record_link, bic, 
+    -- transaction_code, book_date, match_type FROM matched_amounts WHERE rn_bk = 1 AND rn_swift = 1
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, credit_lcy, 
+    instruction_id, debit_amount_from_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_swift
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, credit_lcy, 
+    instruction_id, debit_amount_from_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_bank
+    ) AS combined_results
+    ORDER BY
+        COALESCE(credit_lcy, debit_amount_from_party),
+        COALESCE(trans_reference, instruction_id);
+    
+    SET v_row_count = ROW_COUNT();
+    
+    -- Log performance
+    -- INSERT INTO `tabPerformanceLog` (
+    --     `name`, `creation`, `modified`, `owner`, `modified_by`,
+    --     `procedure_name`, `execution_time_ms`, `rows_processed`, `parameters`
+    -- )
+    -- VALUES (
+    --     CONCAT('rec-', UUID_SHORT()),
+    --     NOW(), NOW(), 'Administrator', 'Administrator',
+    --     'generate_recdrsheet_sp',
+    --     TIMESTAMPDIFF(MICROSECOND, v_start_time, NOW()) / 1000,
+    --     v_row_count,
+    --     CONCAT(p_account_number, '|', p_book_date, '|', p_account_reconciliation)
+    -- );
+    
+    SET SQL_SAFE_UPDATES=1;
+    COMMIT;
+END;
+2025-08-21 13:31:42,375 WARNING database DDL Query made to DB:
+DROP PROCEDURE IF EXISTS `generate_reccrsheet_sp`
+2025-08-21 13:31:42,381 WARNING database DDL Query made to DB:
+CREATE PROCEDURE `generate_reccrsheet_sp`(
+    IN p_account_number VARCHAR(255),
+    IN p_book_date DATE,
+    IN p_account_reconciliation VARCHAR(255)
+)
+BEGIN
+    DECLARE v_row_count INT;
+    DECLARE v_start_time DATETIME DEFAULT NOW();
+
+        -- Declare an exit handler for transaction rollback
+    DECLARE EXIT HANDLER FOR SQLEXCEPTION
+    BEGIN
+        ROLLBACK;
+        RESIGNAL;  -- Re-raise the error to the calling application
+    END;
+    
+    -- Start transaction
+    START TRANSACTION;
+    SET SQL_BIG_SELECTS=1;
+    SET SQL_SAFE_UPDATES=0;  -- Temporarily disable safe update mode    
+    -- First clear existing records
+    DELETE FROM `tabRecCrSheet` 
+    WHERE `account_reconciliation` = p_account_reconciliation
+    AND `account_reconciliation` IS NOT NULL; -- This satisfies safe update mode
+    
+    -- Insert directly from the query results with transformations
+    INSERT INTO `tabRecCrSheet` (
+        `name`,
+        `account_reconciliation`,
+        `account_number`,
+        `recid`,
+        `account_statement`,
+        `cbj_reference`,
+        `narrative`,
+        `suggested_reference`,
+        `description`,
+        `record_link`,
+        `co_code`,
+        `value_date`,
+        `reconciliation_status`,
+        `match_type`,
+        `date_time`,
+        `booking_date`,
+        `color_indicator`,
+        `trans_reference`,
+        `debit_lcy`,
+        `instruction_id`,
+        `credit_amount_for_party`,
+        `transaction_id`,
+        `account_swift`,
+        `session_id`,
+        `swift_type`,
+        `end_to_end_id`,
+        `local_instrument`,
+        `swift_record_link`,
+        `bic`,
+        `transaction_code`,
+        `book_date`,
+        `difference`,
+        `creation`,
+        `modified`,
+        `owner`,
+        `modified_by`
+        )
+    WITH params AS (
+        SELECT 
+            p_account_number AS account_number,
+            p_book_date AS booking_date
+    ),
+    matched_refs AS (
+        SELECT 
+            t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+            t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+            t1.color_indicator, t1.trans_reference, t1.debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+            t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,t2.local_instrument,
+            t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+            "Reconciled" AS reconciliation_status,
+            'reference_match' AS match_type,
+            ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+            ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+        FROM
+            `tabStagedBkStmt` t1
+        JOIN `tabStagedSwift` t2 ON (
+            (t1.debit_lcy = t2.credit_amount_for_party )
+            AND (
+                t1.trans_reference = t2.instruction_id OR
+                t1.trans_reference = t2.transaction_id OR
+                t1.cbj_reference = t2.instruction_id  OR
+                t1.description = t2.instruction_id   OR
+                t1.narrative = t2.instruction_id   OR
+                t1.trans_reference = t2.end_to_end_id 
+            )
+            )
+        CROSS JOIN params p
+        WHERE 
+            t1.debit_lcy <> 0
+            AND t1.account_number = p.account_number
+            AND t2.credit_amount_for_party <> 0
+            AND t2.account_number = p.account_number
+    ),
+    -- matched_amounts AS (
+    --     SELECT 
+    --         t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+    --         t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+    --         t1.color_indicator, t1.trans_reference, t1.debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+    --         t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,
+    --         t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+    --         "Reconciled" AS reconciliation_status,
+    --         'amount_match' AS match_type,
+    --         ROW_NUMBER() OVER (PARTITION BY t1.record_link ORDER BY t2.swift_record_link) AS rn_bk,
+    --         ROW_NUMBER() OVER (PARTITION BY t2.swift_record_link ORDER BY t1.record_link) AS rn_swift
+    --     FROM
+    --         `tabStagedBkStmt` t1
+    --     JOIN `tabStagedSwift` t2 ON (
+    --         t1.debit_lcy = t2.credit_amount_for_party  
+    --         AND t2.transaction_code IN ('971', '202')
+    --     )
+    --     CROSS JOIN params p
+    --     WHERE 
+    --         t1.debit_lcy <> 0
+    --         AND t1.account_number = p.account_number
+    --         AND t2.credit_amount_for_party <> 0
+    --         AND t2.account_number = p.account_number
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    --         AND NOT EXISTS (
+    --             SELECT 1 FROM matched_refs mr 
+    --             WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+    --         )
+    -- ),
+    unmatched_swift AS (
+        SELECT 
+            NULL AS recid, NULL AS account_statement, NULL AS cbj_reference, NULL AS narrative,
+            NULL AS suggested_reference, NULL AS description, NULL AS record_link, NULL AS co_code,
+            NULL AS value_date, NULL AS date_time, NULL AS booking_date, NULL AS color_indicator,
+            NULL AS trans_reference, 0 AS debit_lcy, t2.instruction_id, t2.credit_amount_for_party,
+            t2.transaction_id, t2.account_swift, t2.session_id, t2.swift_type, t2.end_to_end_id,t2.local_instrument,
+            t2.swift_record_link, t2.bic, t2.transaction_code, t2.book_date,
+            NULL AS reconciliation_status,
+            'unmatched_swift' AS match_type
+        FROM `tabStagedSwift` t2
+        CROSS JOIN params p
+        WHERE 
+            t2.account_number = p.account_number
+            AND t2.credit_amount_for_party <> 0
+            -- CRITICAL: Exclude records from BOTH reference and amount matches
+          AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.swift_record_link = t2.swift_record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+          )
+        --   AND NOT EXISTS (
+        --       SELECT 1 FROM matched_amounts ma 
+        --       WHERE ma.swift_record_link = t2.swift_record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+        --   )
+    ),
+    unmatched_bank AS (
+        SELECT 
+            t1.recid, t1.account_statement, t1.cbj_reference, t1.narrative, t1.suggested_reference,
+            t1.description, t1.record_link, t1.co_code, t1.value_date, t1.date_time, t1.booking_date,
+            t1.color_indicator, t1.trans_reference, t1.debit_lcy,            
+            NULL AS instruction_id, 
+            0 AS credit_amount_for_party, 
+            NULL AS transaction_id, 
+            NULL AS account_swift, 
+            NULL AS session_id, 
+            NULL AS swift_type, 
+            NULL AS end_to_end_id,
+            NULL As local_instrument,
+            NULL AS swift_record_link, 
+            NULL AS bic, 
+            NULL AS transaction_code, 
+            NULL AS book_date,
+            NULL AS reconciliation_status,
+            'unmatched_bank' AS match_type
+        FROM `tabStagedBkStmt` t1
+        CROSS JOIN params p
+        WHERE 
+            t1.account_number = p.account_number
+            AND t1.debit_lcy <> 0
+            -- CRITICAL: Exclude records from BOTH reference and amount matches
+            AND NOT EXISTS (
+              SELECT 1 FROM matched_refs mr 
+              WHERE mr.record_link = t1.record_link AND mr.rn_bk = 1 AND mr.rn_swift = 1
+            )
+            -- AND NOT EXISTS (
+            --     SELECT 1 FROM matched_amounts ma 
+            --     WHERE ma.record_link = t1.record_link AND ma.rn_bk = 1 AND ma.rn_swift = 1
+            -- )
+    )
+    SELECT 
+        CONCAT(p_account_number, '-REC-', p_book_date, '-', LPAD(ROW_NUMBER() OVER (), 6, '0')) AS `name`,
+        p_account_reconciliation AS `account_reconciliation`,
+        p_account_number AS `account_number`,
+        recid,
+        account_statement,
+        cbj_reference,
+        narrative,
+        suggested_reference,
+        description,
+        record_link,
+        co_code,
+        value_date,
+        reconciliation_status,
+        match_type,
+        date_time,
+        booking_date,
+        color_indicator,
+        trans_reference,
+        debit_lcy,
+        instruction_id,
+        credit_amount_for_party,
+        transaction_id,
+        account_swift,
+        session_id,
+        swift_type,
+        end_to_end_id,
+        local_instrument,
+        swift_record_link,
+        bic,
+        transaction_code,
+        book_date,
+        (credit_amount_for_party - debit_lcy) AS `difference`,
+        NOW() AS `creation`,
+        NOW() AS `modified`,
+        'Administrator' AS `owner`,
+        'Administrator' AS `modified_by`
+    FROM (
+        -- Your final UNION ALL query from the original procedure
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument, swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM matched_refs WHERE rn_bk = 1 AND rn_swift = 1
+    --     UNION ALL
+    --     SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    -- description, record_link, co_code, value_date, reconciliation_status, 
+    -- date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    -- instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    -- session_id, swift_type, end_to_end_id, swift_record_link, bic, 
+    -- transaction_code, book_date, match_type FROM matched_amounts WHERE rn_bk = 1 AND rn_swift = 1
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_swift
+        UNION ALL
+        SELECT     recid, account_statement, cbj_reference, narrative, suggested_reference,
+    description, record_link, co_code, value_date, reconciliation_status, 
+    date_time, booking_date, color_indicator, trans_reference, debit_lcy, 
+    instruction_id, credit_amount_for_party, transaction_id, account_swift, 
+    session_id, swift_type, end_to_end_id, local_instrument,swift_record_link, bic, 
+    transaction_code, book_date, match_type FROM unmatched_bank
+    ) AS final_data
+    ORDER BY
+        COALESCE(debit_lcy, credit_amount_for_party),
+        COALESCE(trans_reference, instruction_id);
+    
+    -- SET v_row_count = ROW_COUNT();
+    
+    -- -- Log performance
+    -- INSERT INTO `tabPerformanceLog` (
+    --     `name`, `creation`, `modified`, `owner`, `modified_by`,
+    --     `procedure_name`, `execution_time_ms`, `rows_processed`, `parameters`
+    -- )
+    -- VALUES (
+    --     CONCAT('rec-', UUID_SHORT()),
+    --     NOW(), NOW(), 'Administrator', 'Administrator',
+    --     'generate_reccrsheet_sp',
+    --     TIMESTAMPDIFF(MICROSECOND, v_start_time, NOW()) / 1000,
+    --     v_row_count,
+    --     CONCAT(p_account_number, '|', p_book_date, '|', p_account_reconciliation)
+    -- );
+        -- Re-enable safe update mode
+    SET SQL_SAFE_UPDATES=1;
+    COMMIT;
+END;

@@ -1,0 +1,11 @@
+frappe
+erpnext
+hrms
+it_change_management
+payments
+insights
+project_module
+bnk
+ai
+proposal
+amc
